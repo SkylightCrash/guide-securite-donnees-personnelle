@@ -19,8 +19,6 @@ flowchart LR
     C -- "Non" --> E["Les autres comptes restent protégés"]
 ```
 
-> 💡 **Visuel suggéré (`assets/01-effet-domino.png`) :** *schéma illustrant un mot de passe unique réutilisé sur trois services (boutique, réseau social, messagerie) et l'impact d'une fuite sur un seul d'entre eux.*
-
 ---
 
 ## 1. Qu'est-ce qu'un mot de passe solide ?
@@ -63,7 +61,6 @@ flowchart TD
     C --> S3["Compte 3 — mot de passe unique de 20 car."]
 ```
 
-> 💡 **Visuel suggéré (`assets/01-gestionnaire-mdps.png`) :** *capture d'écran floutée d'un gestionnaire de mots de passe montrant un générateur de mot de passe ou le remplissage automatique sur une page de connexion.*
 
 ### Quel outil choisir ?
 
